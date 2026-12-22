@@ -1,0 +1,17 @@
+{
+  "name": "pterosaur-hunt",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A one-minute film of a pterosaur hunting dinosaurs. Every frame and every sound is made by code with three.js.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "still": "node tools/still.mjs",
+    "film": "node tools/film.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.59.1",
+    "three": "^0.186.1"
+  }
+}
